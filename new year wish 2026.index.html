@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy New Year Jyotsana ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: #fdf4e7;
+  color: #3a2f2f;
+  scroll-behavior: smooth;
+}
+
+/* common */
+.section {
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* loading */
+.loading p {
+  font-style: italic;
+}
+.progress {
+  width: 220px;
+  height: 6px;
+  background: #e8e1d3;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+.bar {
+  height: 100%;
+  width: 72%;
+  background: #d6b36a;
+  border-radius: 10px;
+  animation: load 3s ease;
+}
+@keyframes load {
+  from { width: 0; }
+  to { width: 72%; }
+}
+
+/* goals */
+.goals ul {
+  list-style: none;
+  padding: 0;
+}
+.goals li {
+  margin: 14px 0;
+  font-size: 1.05em;
+}
+
+/* cards */
+.card {
+  background: #ffd9e6;
+  padding: 35px;
+  border-radius: 16px;
+  margin: 15px 0;
+  max-width: 300px;
+}
+
+/* songs */
+.song {
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 12px 0;
+  width: 90%;
+  max-width: 320px;
+}
+
+/* night */
+.night {
+  background: radial-gradient(circle at top, #1b2450, #050814);
+  color: gold;
+}
+.night h1 {
+  font-size: 3em;
+}
+
+/* letter */
+.letter-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 18px;
+  max-width: 350px;
+}
+button {
+  margin-top: 20px;
+  padding: 12px 26px;
+  border: none;
+  border-radius: 25px;
+  background: #3a2f2f;
+  color: #fff;
+  font-size: 1em;
+}
+.hidden {
+  display: none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 1 -->
+<section class="section loading">
+  <p>closing 2025 on a good note…</p>
+  <div class="progress"><div class="bar"></div></div>
+  <p>preparing something for 2026 💛</p>
+</section>
+
+<!-- 2 -->
+<section class="section goals">
+  <h2>Goals for 2026</h2>
+  <ul>
+    <li>🌍 Visit places we dream of</li>
+    <li>📚 Learn & grow consistently</li>
+    <li>🧘 Take care of mind & heart</li>
+    <li>❤️ Spend more time together</li>
+  </ul>
+</section>
+
+<!-- 3 -->
+<section class="section">
+  <p><em>simple, honest & heartfelt</em></p>
+
+  <div class="card">You make moments feel lighter 🤍</div>
+  <div class="card">You bring calm where there is noise ✨</div>
+  <div class="card">You feel like home to me 🫶</div>
+</section>
+
+<!-- 4 -->
+<section class="section">
+  <h2>Dedicated to You 🎵</h2>
+
+  <div class="song">
+    <strong>High On You</strong><br>
+    <small>Good vibes only</small>
+  </div>
+
+  <div class="song">
+    <strong>For a Reason</strong><br>
+    <small>Some moments just feel right</small>
+  </div>
+
+  <div class="song">
+    <strong>Soft Hours</strong><br>
+    <small>Because you deserve peace</small>
+  </div>
+</section>
+
+<!-- 5 -->
+<section class="section night">
+  <p>HAPPY NEW YEAR</p>
+  <h1>2026</h1>
+  <p>See what I made for you ✨</p>
+</section>
+
+<!-- 6 -->
+<section class="section">
+  <div class="letter-box">
+    <h3>Hey Jyotsana,</h3>
+    <p>
+      As the new year begins, I just wanted to leave you
+      with a few good thoughts.
+    </p>
+    <p>
+      I hope 2026 brings you peace, growth,
+      soft smiles, and strength for every dream.
+    </p>
+
+    <button onclick="openNote()">Seal it 💌</button>
+
+    <p id="final" class="hidden">
+      <br>
+      Happy New Year ❤️<br>
+      May this year be kind, exciting,
+      and full of beautiful moments for you.<br><br>
+      — Yogesh
+    </p>
+  </div>
+</section>
+
+<script>
+function openNote() {
+  document.getElementById("final").style.display = "block";
+}
+</script>
+
+</body>
+</html>
